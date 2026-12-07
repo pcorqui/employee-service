@@ -47,7 +47,7 @@ class EmployeeServiceImplTest {
         EmployeeResponseDTO result = service.findById(1L);
 
         assertNotNull(result);
-        assertEquals("Carlos", result.getFirstName());
+        assertEquals("Carlos", result.firstName());
         verify(repository, times(1)).findById(1L);
     }
 
