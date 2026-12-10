@@ -1,12 +1,16 @@
 package com.invex.employservice.entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "justificaciones")
+@Getter
+@Setter
 public class Justificacion {
 
     @Id
